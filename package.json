@@ -1,0 +1,15 @@
+{
+  "name": "tech_test_push_operation",
+  "private": true,
+  "scripts": {
+    "build": "bun build main.ts --target bun",
+    "start": "bun run main.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
